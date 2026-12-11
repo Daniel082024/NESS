@@ -1,0 +1,1380 @@
+%PDF-1.3
+%ºß¬à
+3 0 obj
+<</Type /Page
+/Parent 1 0 R
+/Resources 2 0 R
+/MediaBox [0 0 595.2799999999999727 841.8899999999999864]
+/Contents 4 0 R
+>>
+endobj
+4 0 obj
+<<
+/Length 4867
+>>
+stream
+0.200025 w
+0 G
+1. 0.94 0.96 rg
+0. 841.8899999999999864 595.2799999999999727 -841.8899999999999864 re
+f
+1. 0.08 0.58 rg
+0. 841.8899999999999864 595.2799999999999727 -8. re
+f
+BT
+/F2 26 Tf
+29.8999999999999986 TL
+1. 0.078 0.576 rg
+50. 781.8899999999999864 Td
+(Mochi Mochi) Tj
+ET
+BT
+/F1 13 Tf
+14.9499999999999993 TL
+0.471 g
+50. 745.8899999999999864 Td
+(Complete User Guide) Tj
+ET
+BT
+/F1 13 Tf
+14.9499999999999993 TL
+0.471 g
+50. 717.8899999999999864 Td
+(Version 1.0 — 12/12/2026) Tj
+ET
+BT
+/F2 15 Tf
+17.25 TL
+0.118 g
+50. 659.8899999999999864 Td
+(Welcome to Mochi Mochi) Tj
+ET
+BT
+/F1 10.5 Tf
+12.0749999999999993 TL
+0.235 g
+50. 637.8899999999999864 Td
+(Mochi Mochi is a secure, real-time chat application where you communicate with contacts identified by) Tj
+ET
+BT
+/F1 10.5 Tf
+12.0749999999999993 TL
+0.235 g
+50. 622.8899999999999864 Td
+(unique NESS IDs. All text messages are end-to-end encrypted using AES-256-GCM encryption. The app) Tj
+ET
+BT
+/F1 10.5 Tf
+12.0749999999999993 TL
+0.235 g
+50. 607.8899999999999864 Td
+(features presence status, custom emotes, media sharing, turn-by-turn meet-up navigation, and video) Tj
+ET
+BT
+/F1 10.5 Tf
+12.0749999999999993 TL
+0.235 g
+50. 592.8899999999999864 Td
+(calling — all optimized for mobile.) Tj
+ET
+BT
+/F2 15 Tf
+17.25 TL
+0.118 g
+50. 557.8899999999999864 Td
+(1. Your NESS ID) Tj
+ET
+BT
+/F1 10.5 Tf
+12.0749999999999993 TL
+0.235 g
+50. 535.8899999999999864 Td
+(Every Mochi Mochi user has a unique NESS ID \(format: NESS-XXXX-XXXX\). Find yours on the Chats) Tj
+ET
+BT
+/F1 10.5 Tf
+12.0749999999999993 TL
+0.235 g
+50. 520.8899999999999864 Td
+(screen at the top. Share it with friends so they can add you as a contact. When someone gives you their) Tj
+ET
+BT
+/F1 10.5 Tf
+12.0749999999999993 TL
+0.235 g
+50. 505.8899999999999864 Td
+(NESS ID, tap the "+" button to add them by entering their ID and a display name.) Tj
+ET
+BT
+/F2 15 Tf
+17.25 TL
+0.118 g
+50. 470.8899999999999864 Td
+(2. Presence Status) Tj
+ET
+BT
+/F1 10.5 Tf
+12.0749999999999993 TL
+0.235 g
+50. 448.8899999999999864 Td
+(Your status updates automatically based on your activity — no manual toggling needed:) Tj
+ET
+BT
+/F1 10.5 Tf
+12.0749999999999993 TL
+0.235 g
+50. 423.8899999999999864 Td
+(•  Online — You are active and using the app.) Tj
+ET
+BT
+/F1 10.5 Tf
+12.0749999999999993 TL
+0.235 g
+50. 402.8899999999999864 Td
+(•  Busy — You are currently in a chat session.) Tj
+ET
+BT
+/F1 10.5 Tf
+12.0749999999999993 TL
+0.235 g
+50. 381.8899999999999864 Td
+(•  Offline — You are inactive or the app is in the background.) Tj
+ET
+BT
+/F1 10.5 Tf
+12.0749999999999993 TL
+0.235 g
+50. 360.8899999999999864 Td
+(A heartbeat refreshes your status every 30 seconds. If the app is closed unexpectedly, a 90-second) Tj
+ET
+BT
+/F1 10.5 Tf
+12.0749999999999993 TL
+0.235 g
+50. 345.8899999999999864 Td
+(staleness check automatically marks you as offline. Contact statuses are shown as colored dots next to) Tj
+ET
+BT
+/F1 10.5 Tf
+12.0749999999999993 TL
+0.235 g
+50. 330.8899999999999864 Td
+(their names: green = online, orange = busy, grey = offline.) Tj
+ET
+BT
+/F2 15 Tf
+17.25 TL
+0.118 g
+50. 295.8899999999999864 Td
+(3. Encrypted Chat) Tj
+ET
+BT
+/F1 10.5 Tf
+12.0749999999999993 TL
+0.235 g
+50. 273.8899999999999864 Td
+(All text messages are encrypted end-to-end with AES-256-GCM. A shared encryption key is generated) Tj
+ET
+BT
+/F1 10.5 Tf
+12.0749999999999993 TL
+0.235 g
+50. 258.8899999999999864 Td
+(when you add a contact. Messages are encrypted on your device before sending and can only be) Tj
+ET
+BT
+/F1 10.5 Tf
+12.0749999999999993 TL
+0.235 g
+50. 243.8899999999999864 Td
+(decrypted by you and your contact. A lock icon at the top of each chat confirms encryption is active.) Tj
+ET
+BT
+/F2 15 Tf
+17.25 TL
+0.118 g
+50. 208.8899999999999864 Td
+(4. Emotes & Reactions) Tj
+ET
+BT
+/F1 10.5 Tf
+12.0749999999999993 TL
+0.235 g
+50. 186.8899999999999864 Td
+(Mochi Mochi features eight premium emote sets — six character sets and two Historical Figure sets —) Tj
+ET
+BT
+/F1 10.5 Tf
+12.0749999999999993 TL
+0.235 g
+50. 171.8899999999999864 Td
+(each with its own personality. Every set is available in three sizes — 112px, 56px, and 28px — so it looks) Tj
+ET
+BT
+/F1 10.5 Tf
+12.0749999999999993 TL
+0.235 g
+50. 156.8899999999999864 Td
+(crisp anywhere you use it:) Tj
+ET
+BT
+/F1 10.5 Tf
+12.0749999999999993 TL
+0.235 g
+50. 131.8899999999999864 Td
+(•  Cassandra \(The Companion\) — The loyal Dalmatian. Loyal, playful, curious, brave, affectionate.) Tj
+ET
+BT
+/F1 10.5 Tf
+12.0749999999999993 TL
+0.235 g
+50. 110.8899999999999864 Td
+(•  Neil \(The Navigator, age 27\) — The steady hand that guides the group. Strategic, decisive, protective,) Tj
+ET
+BT
+/F1 10.5 Tf
+12.0749999999999993 TL
+0.235 g
+50. 95.8899999999999864 Td
+(   charismatic, calm under pressure.) Tj
+ET
+BT
+/F1 10.5 Tf
+12.0749999999999993 TL
+0.235 g
+50. 74.8899999999999864 Td
+(•  Sapphire \(The Explorer, age 24\) — The spark that pulls the group forward. Energetic, optimistic,) Tj
+ET
+endstream
+endobj
+5 0 obj
+<</Type /Page
+/Parent 1 0 R
+/Resources 2 0 R
+/MediaBox [0 0 595.2799999999999727 841.8899999999999864]
+/Contents 6 0 R
+>>
+endobj
+6 0 obj
+<<
+/Length 5377
+>>
+stream
+0.200025 w
+0 G
+BT
+/F1 10.5 Tf
+12.0749999999999993 TL
+0.235 g
+50. 781.8899999999999864 Td
+(   adventurous, spontaneous, enthusiastic.) Tj
+ET
+BT
+/F1 10.5 Tf
+12.0749999999999993 TL
+0.235 g
+50. 760.8899999999999864 Td
+(•  Eloise \(The Tactician, age 26\) — The mind that decodes the world. Analytical, poised, resourceful,) Tj
+ET
+BT
+/F1 10.5 Tf
+12.0749999999999993 TL
+0.235 g
+50. 745.8899999999999864 Td
+(   perceptive, fiercely loyal.) Tj
+ET
+BT
+/F1 10.5 Tf
+12.0749999999999993 TL
+0.235 g
+50. 724.8899999999999864 Td
+(•  Sirus \(The Visionary, age 29\) — The dreamer who sees beyond the horizon. Serene, introspective,) Tj
+ET
+BT
+/F1 10.5 Tf
+12.0749999999999993 TL
+0.235 g
+50. 709.8899999999999864 Td
+(   creative, intuitive, stylish.) Tj
+ET
+BT
+/F1 10.5 Tf
+12.0749999999999993 TL
+0.235 g
+50. 688.8899999999999864 Td
+(•  Carol \(The Shadow, age 25\) — All in black, sharp and witty. Bold, witty, independent, loyal, edgy.) Tj
+ET
+BT
+/F1 10.5 Tf
+12.0749999999999993 TL
+0.235 g
+50. 667.8899999999999864 Td
+(•  Louis XIV \(The Sun King\) — The absolute monarch of France. Royal, grand, dramatic, powerful,) Tj
+ET
+BT
+/F1 10.5 Tf
+12.0749999999999993 TL
+0.235 g
+50. 652.8899999999999864 Td
+(   opulent.) Tj
+ET
+BT
+/F1 10.5 Tf
+12.0749999999999993 TL
+0.235 g
+50. 631.8899999999999864 Td
+(•  Cleopatra \(The Queen of Egypt\) — Ruler of the Nile. Regal, cunning, powerful, charismatic, timeless.) Tj
+ET
+BT
+/F1 10.5 Tf
+12.0749999999999993 TL
+0.235 g
+50. 610.8899999999999864 Td
+(Each set costs $4.90 as a one-time payment, made with Metamask. When you tap "Add Emotes" on a set,) Tj
+ET
+BT
+/F1 10.5 Tf
+12.0749999999999993 TL
+0.235 g
+50. 595.8899999999999864 Td
+(your Metamask wallet opens and sends $4.90 worth of ETH to the Mochi Mochi Ethereum address. The) Tj
+ET
+BT
+/F1 10.5 Tf
+12.0749999999999993 TL
+0.235 g
+50. 580.8899999999999864 Td
+(exact ETH amount is calculated from the live ETH/USD price at the moment of payment. Once the) Tj
+ET
+BT
+/F1 10.5 Tf
+12.0749999999999993 TL
+0.235 g
+50. 565.8899999999999864 Td
+(transaction confirms, the set is permanently unlocked for your account and the emotes are ready to use in) Tj
+ET
+BT
+/F1 10.5 Tf
+12.0749999999999993 TL
+0.235 g
+50. 550.8899999999999864 Td
+(three sizes.) Tj
+ET
+BT
+/F1 10.5 Tf
+12.0749999999999993 TL
+0.235 g
+50. 525.8899999999999864 Td
+(To send an emote: tap the smiley icon in the chat input bar, then tap any emote.) Tj
+ET
+BT
+/F1 10.5 Tf
+12.0749999999999993 TL
+0.235 g
+50. 500.8899999999999864 Td
+(To add your own custom emotes: Go to the Emotes tab, tap the + button, upload an image and give it a) Tj
+ET
+BT
+/F1 10.5 Tf
+12.0749999999999993 TL
+0.235 g
+50. 485.8899999999999864 Td
+(name. Your custom emotes appear in the Custom Emotes section.) Tj
+ET
+BT
+/F1 10.5 Tf
+12.0749999999999993 TL
+0.235 g
+50. 460.8899999999999864 Td
+(To share a set: tap the Share button on any character card to share it with friends via your device share) Tj
+ET
+BT
+/F1 10.5 Tf
+12.0749999999999993 TL
+0.235 g
+50. 445.8899999999999864 Td
+(sheet.) Tj
+ET
+BT
+/F1 10.5 Tf
+12.0749999999999993 TL
+0.235 g
+50. 420.8899999999999864 Td
+(To react to a message: Long-press any message bubble, then select an emote. Reactions appear below) Tj
+ET
+BT
+/F1 10.5 Tf
+12.0749999999999993 TL
+0.235 g
+50. 405.8899999999999864 Td
+(the message.) Tj
+ET
+BT
+/F2 15 Tf
+17.25 TL
+0.118 g
+50. 370.8899999999999864 Td
+(5. Media Sharing) Tj
+ET
+BT
+/F1 10.5 Tf
+12.0749999999999993 TL
+0.235 g
+50. 348.8899999999999864 Td
+(Send pictures and videos directly in chat. Tap the paperclip icon to attach a media file. Images and videos) Tj
+ET
+BT
+/F1 10.5 Tf
+12.0749999999999993 TL
+0.235 g
+50. 333.8899999999999864 Td
+(are uploaded and displayed with fast compression for smooth performance on any connection. Videos play) Tj
+ET
+BT
+/F1 10.5 Tf
+12.0749999999999993 TL
+0.235 g
+50. 318.8899999999999864 Td
+(inline.) Tj
+ET
+BT
+/F2 15 Tf
+17.25 TL
+0.118 g
+50. 283.8899999999999864 Td
+(6. Typing Indicators) Tj
+ET
+BT
+/F1 10.5 Tf
+12.0749999999999993 TL
+0.235 g
+50. 261.8899999999999864 Td
+(When your contact is typing a message, you will see an animated "typing..." indicator with bouncing dots at) Tj
+ET
+BT
+/F1 10.5 Tf
+12.0749999999999993 TL
+0.235 g
+50. 246.8899999999999864 Td
+(the bottom of the chat. This lets you know a reply is on the way.) Tj
+ET
+BT
+/F2 15 Tf
+17.25 TL
+0.118 g
+50. 211.8899999999999864 Td
+(7. Meet Mode — Turn-by-Turn Navigation) Tj
+ET
+BT
+/F1 10.5 Tf
+12.0749999999999993 TL
+0.235 g
+50. 189.8899999999999864 Td
+(Meet mode walks you to your contact with turn-by-turn guidance over a live 2D map. The route between) Tj
+ET
+BT
+/F1 10.5 Tf
+12.0749999999999993 TL
+0.235 g
+50. 174.8899999999999864 Td
+(the two of you is computed by OSRM \(Open Source Routing Machine\) as the optimal walking path and) Tj
+ET
+BT
+/F1 10.5 Tf
+12.0749999999999993 TL
+0.235 g
+50. 159.8899999999999864 Td
+(drawn as a glowing pink line.) Tj
+ET
+BT
+/F1 10.5 Tf
+12.0749999999999993 TL
+0.235 g
+50. 134.8899999999999864 Td
+(How to start a meet:) Tj
+ET
+BT
+/F1 10.5 Tf
+12.0749999999999993 TL
+0.235 g
+50. 109.8899999999999864 Td
+(•  Open a chat and tap the location pin icon in the header.) Tj
+ET
+BT
+/F1 10.5 Tf
+12.0749999999999993 TL
+0.235 g
+50. 88.8899999999999864 Td
+(•  Tap "Share Location" to begin. Both you and your contact must share locations.) Tj
+ET
+BT
+/F1 10.5 Tf
+12.0749999999999993 TL
+0.235 g
+50. 67.8899999999999864 Td
+(•  The 2D map opens with the pink OSRM route connecting your position to your contact.) Tj
+ET
+endstream
+endobj
+7 0 obj
+<</Type /Page
+/Parent 1 0 R
+/Resources 2 0 R
+/MediaBox [0 0 595.2799999999999727 841.8899999999999864]
+/Contents 8 0 R
+>>
+endobj
+8 0 obj
+<<
+/Length 5515
+>>
+stream
+0.200025 w
+0 G
+BT
+/F1 10.5 Tf
+12.0749999999999993 TL
+0.235 g
+50. 781.8899999999999864 Td
+(Turn-by-turn guidance: A guidance card overlaid on the map tells you the next move — "Turn left", "Turn) Tj
+ET
+BT
+/F1 10.5 Tf
+12.0749999999999993 TL
+0.235 g
+50. 766.8899999999999864 Td
+(right", "Keep right", "Continue straight", "Take roundabout" or "You have arrived" — along with the distance) Tj
+ET
+BT
+/F1 10.5 Tf
+12.0749999999999993 TL
+0.235 g
+50. 751.8899999999999864 Td
+(to that maneuver. It updates as you walk, and if you drift off the route it warns you that you are facing the) Tj
+ET
+BT
+/F1 10.5 Tf
+12.0749999999999993 TL
+0.235 g
+50. 736.8899999999999864 Td
+(wrong way and to turn around.) Tj
+ET
+BT
+/F1 10.5 Tf
+12.0749999999999993 TL
+0.235 g
+50. 711.8899999999999864 Td
+(The route recalculates as you move: after roughly 20 metres of walking, the pink line restarts from your) Tj
+ET
+BT
+/F1 10.5 Tf
+12.0749999999999993 TL
+0.235 g
+50. 696.8899999999999864 Td
+(current position and follows the optimal path. Your last route is cached on the device, so guidance keeps) Tj
+ET
+BT
+/F1 10.5 Tf
+12.0749999999999993 TL
+0.235 g
+50. 681.8899999999999864 Td
+(working through a brief loss of signal.) Tj
+ET
+BT
+/F1 10.5 Tf
+12.0749999999999993 TL
+0.235 g
+50. 656.8899999999999864 Td
+(AR View: Tap the camera icon to switch to AR. Your camera shows the real world with the same pink) Tj
+ET
+BT
+/F1 10.5 Tf
+12.0749999999999993 TL
+0.235 g
+50. 641.8899999999999864 Td
+(fluorescent line overlaid along the route and the same turn-by-turn card, plus a floating label with the) Tj
+ET
+BT
+/F1 10.5 Tf
+12.0749999999999993 TL
+0.235 g
+50. 626.8899999999999864 Td
+(contact name and live distance.) Tj
+ET
+BT
+/F1 10.5 Tf
+12.0749999999999993 TL
+0.235 g
+50. 601.8899999999999864 Td
+(Proximity Alert: When you are within 50 meters of your contact, the app emits an audible beep and displays) Tj
+ET
+BT
+/F1 10.5 Tf
+12.0749999999999993 TL
+0.235 g
+50. 586.8899999999999864 Td
+(an alert banner. Both you and your contact are notified simultaneously, so you never miss each other.) Tj
+ET
+BT
+/F2 15 Tf
+17.25 TL
+0.118 g
+50. 551.8899999999999864 Td
+(8. Video Calls) Tj
+ET
+BT
+/F1 10.5 Tf
+12.0749999999999993 TL
+0.235 g
+50. 529.8899999999999864 Td
+(Start a video call from any chat by tapping the video camera icon in the header.) Tj
+ET
+BT
+/F1 10.5 Tf
+12.0749999999999993 TL
+0.235 g
+50. 504.8899999999999864 Td
+(Features:) Tj
+ET
+BT
+/F1 10.5 Tf
+12.0749999999999993 TL
+0.235 g
+50. 479.8899999999999864 Td
+(•  Background Noise Suppression — Enabled by default. Toggle on/off during the call to filter out ambient) Tj
+ET
+BT
+/F1 10.5 Tf
+12.0749999999999993 TL
+0.235 g
+50. 464.8899999999999864 Td
+(   noise.) Tj
+ET
+BT
+/F1 10.5 Tf
+12.0749999999999993 TL
+0.235 g
+50. 443.8899999999999864 Td
+(•  Voice-to-Text Transcript — Toggle to see a live transcription of speech during the call. Great for) Tj
+ET
+BT
+/F1 10.5 Tf
+12.0749999999999993 TL
+0.235 g
+50. 428.8899999999999864 Td
+(   accessibility or note-taking.) Tj
+ET
+BT
+/F1 10.5 Tf
+12.0749999999999993 TL
+0.235 g
+50. 407.8899999999999864 Td
+(•  Pinch-to-Zoom — Use two fingers to zoom in and out on the video for a closer look.) Tj
+ET
+BT
+/F1 10.5 Tf
+12.0749999999999993 TL
+0.235 g
+50. 386.8899999999999864 Td
+(•  Low Bitrate Codecs — Optimized codec selection ensures smooth video even on weak WiFi or mobile) Tj
+ET
+BT
+/F1 10.5 Tf
+12.0749999999999993 TL
+0.235 g
+50. 371.8899999999999864 Td
+(   data connections.) Tj
+ET
+BT
+/F1 10.5 Tf
+12.0749999999999993 TL
+0.235 g
+50. 350.8899999999999864 Td
+(•  Call Alerts — If someone calls you while your phone is locked or the app is closed, a notification) Tj
+ET
+BT
+/F1 10.5 Tf
+12.0749999999999993 TL
+0.235 g
+50. 335.8899999999999864 Td
+(   appears. Tapping it opens Mochi Mochi on the incoming call screen so you can accept or decline.) Tj
+ET
+BT
+/F1 10.5 Tf
+12.0749999999999993 TL
+0.235 g
+50. 314.8899999999999864 Td
+(Note: Video calling uses WebRTC peer-to-peer technology. For the best experience, ensure you have a) Tj
+ET
+BT
+/F1 10.5 Tf
+12.0749999999999993 TL
+0.235 g
+50. 299.8899999999999864 Td
+(stable WiFi connection. The app automatically adapts video quality based on your network conditions.) Tj
+ET
+BT
+/F2 15 Tf
+17.25 TL
+0.118 g
+50. 264.8899999999999864 Td
+(9. Voice Calls) Tj
+ET
+BT
+/F1 10.5 Tf
+12.0749999999999993 TL
+0.235 g
+50. 242.8899999999999864 Td
+(Start a voice call from any chat by tapping the phone icon in the header.) Tj
+ET
+BT
+/F1 10.5 Tf
+12.0749999999999993 TL
+0.235 g
+50. 217.8899999999999864 Td
+(Features:) Tj
+ET
+BT
+/F1 10.5 Tf
+12.0749999999999993 TL
+0.235 g
+50. 192.8899999999999864 Td
+(•  Audio-Only — Uses only your microphone for a lightweight, low-bandwidth call.) Tj
+ET
+BT
+/F1 10.5 Tf
+12.0749999999999993 TL
+0.235 g
+50. 171.8899999999999864 Td
+(•  Call Recording — Tap the record button during a call to capture both sides of the conversation. A timer) Tj
+ET
+BT
+/F1 10.5 Tf
+12.0749999999999993 TL
+0.235 g
+50. 156.8899999999999864 Td
+(   shows the recording duration.) Tj
+ET
+BT
+/F1 10.5 Tf
+12.0749999999999993 TL
+0.235 g
+50. 135.8899999999999864 Td
+(•  Saved to Chat — When the call ends, the recording is saved directly to your chat history as an audio) Tj
+ET
+BT
+/F1 10.5 Tf
+12.0749999999999993 TL
+0.235 g
+50. 120.8899999999999864 Td
+(   message.) Tj
+ET
+BT
+/F1 10.5 Tf
+12.0749999999999993 TL
+0.235 g
+50. 99.8899999999999864 Td
+(•  In-Bubble Playback — Play recordings right inside the message bubble with a play/pause bar, a seek) Tj
+ET
+BT
+/F1 10.5 Tf
+12.0749999999999993 TL
+0.235 g
+50. 84.8899999999999864 Td
+(   handle, and a volume slider.) Tj
+ET
+endstream
+endobj
+9 0 obj
+<</Type /Page
+/Parent 1 0 R
+/Resources 2 0 R
+/MediaBox [0 0 595.2799999999999727 841.8899999999999864]
+/Contents 10 0 R
+>>
+endobj
+10 0 obj
+<<
+/Length 4788
+>>
+stream
+0.200025 w
+0 G
+BT
+/F1 10.5 Tf
+12.0749999999999993 TL
+0.235 g
+50. 781.8899999999999864 Td
+(•  Download — Tap the download icon on any voice message to save the recording as a .webm file.) Tj
+ET
+BT
+/F1 10.5 Tf
+12.0749999999999993 TL
+0.235 g
+50. 760.8899999999999864 Td
+(•  Mute — Toggle your microphone on or off during the call.) Tj
+ET
+BT
+/F1 10.5 Tf
+12.0749999999999993 TL
+0.235 g
+50. 739.8899999999999864 Td
+(•  Call Alerts — A notification reaches you if the call arrives while your phone is locked or the app is) Tj
+ET
+BT
+/F1 10.5 Tf
+12.0749999999999993 TL
+0.235 g
+50. 724.8899999999999864 Td
+(   closed, so you never miss it.) Tj
+ET
+BT
+/F2 15 Tf
+17.25 TL
+0.118 g
+50. 693.8899999999999864 Td
+(10. Predictive Search) Tj
+ET
+BT
+/F1 10.5 Tf
+12.0749999999999993 TL
+0.235 g
+50. 671.8899999999999864 Td
+(The Discover screen helps you find and connect with other users.) Tj
+ET
+BT
+/F1 10.5 Tf
+12.0749999999999993 TL
+0.235 g
+50. 646.8899999999999864 Td
+(How to search:) Tj
+ET
+BT
+/F1 10.5 Tf
+12.0749999999999993 TL
+0.235 g
+50. 621.8899999999999864 Td
+(•  Type a name, town, or NESS ID in the search bar. A predictive dropdown suggests matching results as) Tj
+ET
+BT
+/F1 10.5 Tf
+12.0749999999999993 TL
+0.235 g
+50. 606.8899999999999864 Td
+(   you type.) Tj
+ET
+BT
+/F1 10.5 Tf
+12.0749999999999993 TL
+0.235 g
+50. 585.8899999999999864 Td
+(•  Tap any suggestion to instantly filter the list.) Tj
+ET
+BT
+/F1 10.5 Tf
+12.0749999999999993 TL
+0.235 g
+50. 564.8899999999999864 Td
+(•  Toggle the Nearby button to filter by proximity. Your discovery radius is configurable in Settings \(0–100) Tj
+ET
+BT
+/F1 10.5 Tf
+12.0749999999999993 TL
+0.235 g
+50. 549.8899999999999864 Td
+(   km\).) Tj
+ET
+BT
+/F1 10.5 Tf
+12.0749999999999993 TL
+0.235 g
+50. 528.8899999999999864 Td
+(To add a contact: tap the + button next to a user to send a friend request. Once accepted, they appear in) Tj
+ET
+BT
+/F1 10.5 Tf
+12.0749999999999993 TL
+0.235 g
+50. 513.8899999999999864 Td
+(your contacts list.) Tj
+ET
+BT
+/F2 15 Tf
+17.25 TL
+0.118 g
+50. 478.8899999999999864 Td
+(11. Connectivity) Tj
+ET
+BT
+/F1 10.5 Tf
+12.0749999999999993 TL
+0.235 g
+50. 456.8899999999999864 Td
+(Mochi Mochi works over WiFi and mobile data. The app automatically reconnects when your connection) Tj
+ET
+BT
+/F1 10.5 Tf
+12.0749999999999993 TL
+0.235 g
+50. 441.8899999999999864 Td
+(drops and resumes. Real-time message delivery uses persistent connections for instant delivery. All data is) Tj
+ET
+BT
+/F1 10.5 Tf
+12.0749999999999993 TL
+0.235 g
+50. 426.8899999999999864 Td
+(encrypted in transit.) Tj
+ET
+BT
+/F2 15 Tf
+17.25 TL
+0.118 g
+50. 391.8899999999999864 Td
+(12. Privacy & Security) Tj
+ET
+BT
+/F1 10.5 Tf
+12.0749999999999993 TL
+0.235 g
+50. 369.8899999999999864 Td
+(•  All text messages are AES-256-GCM encrypted end-to-end.) Tj
+ET
+BT
+/F1 10.5 Tf
+12.0749999999999993 TL
+0.235 g
+50. 348.8899999999999864 Td
+(•  Location data is only shared when you explicitly start a Meet session.) Tj
+ET
+BT
+/F1 10.5 Tf
+12.0749999999999993 TL
+0.235 g
+50. 327.8899999999999864 Td
+(•  You can stop sharing your location at any time by leaving Meet mode.) Tj
+ET
+BT
+/F1 10.5 Tf
+12.0749999999999993 TL
+0.235 g
+50. 306.8899999999999864 Td
+(•  Your NESS ID is a public identifier — share it freely, like a phone number.) Tj
+ET
+BT
+/F2 15 Tf
+17.25 TL
+0.118 g
+50. 275.8899999999999864 Td
+(13. Terms of Service & Privacy Policy) Tj
+ET
+BT
+/F1 10.5 Tf
+12.0749999999999993 TL
+0.235 g
+50. 253.8899999999999864 Td
+(•  Agreement — Every new account must agree to the Terms of Service and Privacy Policy at) Tj
+ET
+BT
+/F1 10.5 Tf
+12.0749999999999993 TL
+0.235 g
+50. 238.8899999999999864 Td
+(   registration, before the account is created.) Tj
+ET
+BT
+/F1 10.5 Tf
+12.0749999999999993 TL
+0.235 g
+50. 217.8899999999999864 Td
+(•  Download — Open Settings and tap "Terms of Service & Privacy Policy" to save the full document as a) Tj
+ET
+BT
+/F1 10.5 Tf
+12.0749999999999993 TL
+0.235 g
+50. 202.8899999999999864 Td
+(   PDF.) Tj
+ET
+BT
+/F1 10.5 Tf
+12.0749999999999993 TL
+0.235 g
+50. 181.8899999999999864 Td
+(•  What it covers — Accounts and email registration, acceptable use, your content, emote payments,) Tj
+ET
+BT
+/F1 10.5 Tf
+12.0749999999999993 TL
+0.235 g
+50. 166.8899999999999864 Td
+(   location and camera use, call alerts, the data we collect, how it is used, and your rights.) Tj
+ET
+BT
+/F2 15 Tf
+17.25 TL
+0.118 g
+50. 135.8899999999999864 Td
+(14. Tips & Tricks) Tj
+ET
+BT
+/F1 10.5 Tf
+12.0749999999999993 TL
+0.235 g
+50. 113.8899999999999864 Td
+(•  Long-press a message to add a reaction or reply.) Tj
+ET
+BT
+/F1 10.5 Tf
+12.0749999999999993 TL
+0.235 g
+50. 92.8899999999999864 Td
+(•  Use custom emotes to personalize your conversations.) Tj
+ET
+BT
+/F1 10.5 Tf
+12.0749999999999993 TL
+0.235 g
+50. 71.8899999999999864 Td
+(•  Meet mode guides you turn by turn on the 2D map and in AR view — the OSRM route recalculates as) Tj
+ET
+endstream
+endobj
+11 0 obj
+<</Type /Page
+/Parent 1 0 R
+/Resources 2 0 R
+/MediaBox [0 0 595.2799999999999727 841.8899999999999864]
+/Contents 12 0 R
+>>
+endobj
+12 0 obj
+<<
+/Length 1253
+>>
+stream
+0.200025 w
+0 G
+BT
+/F1 10.5 Tf
+12.0749999999999993 TL
+0.235 g
+50. 781.8899999999999864 Td
+(   you walk.) Tj
+ET
+BT
+/F1 10.5 Tf
+12.0749999999999993 TL
+0.235 g
+50. 760.8899999999999864 Td
+(•  Tap the phone icon in chat to start a voice call, then tap record — it saves to your chat history) Tj
+ET
+BT
+/F1 10.5 Tf
+12.0749999999999993 TL
+0.235 g
+50. 745.8899999999999864 Td
+(   automatically.) Tj
+ET
+BT
+/F1 10.5 Tf
+12.0749999999999993 TL
+0.235 g
+50. 724.8899999999999864 Td
+(•  Play voice recordings directly in the chat bubble, or tap the download icon to save them.) Tj
+ET
+BT
+/F1 10.5 Tf
+12.0749999999999993 TL
+0.235 g
+50. 703.8899999999999864 Td
+(•  Search predicts names, towns, and NESS IDs as you type — tap a suggestion to filter instantly.) Tj
+ET
+BT
+/F1 10.5 Tf
+12.0749999999999993 TL
+0.235 g
+50. 682.8899999999999864 Td
+(•  Leave Call Alerts switched on so a call still reaches you when the app is closed.) Tj
+ET
+BT
+/F1 10.5 Tf
+12.0749999999999993 TL
+0.235 g
+50. 661.8899999999999864 Td
+(•  Download the Terms of Service and Privacy Policy from Settings, and this guide from the Guide tab.) Tj
+ET
+BT
+/F1 10.5 Tf
+12.0749999999999993 TL
+0.235 g
+50. 640.8899999999999864 Td
+(•  Download this guide anytime from the Guide tab for offline reference.) Tj
+ET
+endstream
+endobj
+13 0 obj
+<</Type /Page
+/Parent 1 0 R
+/Resources 2 0 R
+/MediaBox [0 0 595.2799999999999727 841.8899999999999864]
+/Contents 14 0 R
+>>
+endobj
+14 0 obj
+<<
+/Length 419
+>>
+stream
+0.200025 w
+0 G
+1. 0.94 0.96 rg
+0. 841.8899999999999864 595.2799999999999727 -841.8899999999999864 re
+f
+BT
+/F2 20 Tf
+23. TL
+1. 0.078 0.576 rg
+50. 440.9449999999999932 Td
+(Mochi Mochi) Tj
+ET
+BT
+/F1 11 Tf
+12.6499999999999986 TL
+0.471 g
+50. 410.9449999999999932 Td
+(Stay connected. Stay encrypted. Stay adorable.) Tj
+ET
+BT
+/F1 11 Tf
+12.6499999999999986 TL
+0.471 g
+50. 390.9449999999999932 Td
+(Generated on 12/12/2026) Tj
+ET
+endstream
+endobj
+1 0 obj
+<</Type /Pages
+/Kids [3 0 R 5 0 R 7 0 R 9 0 R 11 0 R 13 0 R ]
+/Count 6
+>>
+endobj
+15 0 obj
+<<
+/Type /Font
+/BaseFont /Helvetica
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+16 0 obj
+<<
+/Type /Font
+/BaseFont /Helvetica-Bold
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+17 0 obj
+<<
+/Type /Font
+/BaseFont /Helvetica-Oblique
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+18 0 obj
+<<
+/Type /Font
+/BaseFont /Helvetica-BoldOblique
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+19 0 obj
+<<
+/Type /Font
+/BaseFont /Courier
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+20 0 obj
+<<
+/Type /Font
+/BaseFont /Courier-Bold
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+21 0 obj
+<<
+/Type /Font
+/BaseFont /Courier-Oblique
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+22 0 obj
+<<
+/Type /Font
+/BaseFont /Courier-BoldOblique
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+23 0 obj
+<<
+/Type /Font
+/BaseFont /Times-Roman
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+24 0 obj
+<<
+/Type /Font
+/BaseFont /Times-Bold
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+25 0 obj
+<<
+/Type /Font
+/BaseFont /Times-Italic
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+26 0 obj
+<<
+/Type /Font
+/BaseFont /Times-BoldItalic
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+27 0 obj
+<<
+/Type /Font
+/BaseFont /ZapfDingbats
+/Subtype /Type1
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+28 0 obj
+<<
+/Type /Font
+/BaseFont /Symbol
+/Subtype /Type1
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+2 0 obj
+<<
+/ProcSet [/PDF /Text /ImageB /ImageC /ImageI]
+/Font <<
+/F1 15 0 R
+/F2 16 0 R
+/F3 17 0 R
+/F4 18 0 R
+/F5 19 0 R
+/F6 20 0 R
+/F7 21 0 R
+/F8 22 0 R
+/F9 23 0 R
+/F10 24 0 R
+/F11 25 0 R
+/F12 26 0 R
+/F13 27 0 R
+/F14 28 0 R
+>>
+/XObject <<
+>>
+>>
+endobj
+29 0 obj
+<<
+/Producer (jsPDF 4.2.1)
+/CreationDate (D:20261212003830+07'00')
+>>
+endobj
+30 0 obj
+<<
+/Type /Catalog
+/Pages 1 0 R
+/OpenAction [3 0 R /FitH null]
+/PageLayout /OneColumn
+>>
+endobj
+xref
+0 31
+0000000000 65535 f 
+0000023375 00000 n 
+0000025229 00000 n 
+0000000015 00000 n 
+0000000152 00000 n 
+0000005071 00000 n 
+0000005208 00000 n 
+0000010637 00000 n 
+0000010774 00000 n 
+0000016341 00000 n 
+0000016479 00000 n 
+0000021320 00000 n 
+0000021459 00000 n 
+0000022765 00000 n 
+0000022904 00000 n 
+0000023464 00000 n 
+0000023590 00000 n 
+0000023721 00000 n 
+0000023855 00000 n 
+0000023993 00000 n 
+0000024117 00000 n 
+0000024246 00000 n 
+0000024378 00000 n 
+0000024514 00000 n 
+0000024642 00000 n 
+0000024769 00000 n 
+0000024898 00000 n 
+0000025031 00000 n 
+0000025133 00000 n 
+0000025482 00000 n 
+0000025568 00000 n 
+trailer
+<<
+/Size 31
+/Root 30 0 R
+/Info 29 0 R
+/ID [ <AB9C56A8CB255F5CC693FAA3BFAA75EA> <AB9C56A8CB255F5CC693FAA3BFAA75EA> ]
+>>
+startxref
+25672
+%%EOF
